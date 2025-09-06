@@ -1,6 +1,7 @@
 plugins {
     alias(libs.plugins.kotlin.jvm)
     application
+    kotlin("plugin.serialization") version "1.9.10"
 }
 
 repositories {
@@ -11,6 +12,8 @@ dependencies {
     // Ktor dependencies
     implementation("io.ktor:ktor-server-core-jvm:2.3.12")
     implementation("io.ktor:ktor-server-netty-jvm:2.3.12")
+    implementation("io.ktor:ktor-server-content-negotiation:2.3.12")
+    implementation("io.ktor:ktor-serialization-kotlinx-json:2.3.12")
     implementation("ch.qos.logback:logback-classic:1.4.11")
     
     // Test dependencies
